@@ -9,3 +9,8 @@ Hecho por leonel, en 1º DAW del IES La Asunción
 - [affaan-m/ECC](https://github.com/affaan-m/ECC): Lo elegi porque utiliza la inteligencia artificial para tareas de programación.
 - [microsoft/vscode](https://github.com/microsoft/vscode): Lo elegi porque Visual Studio Code es una herramienta muy útil que uso bastante en clase.
 - [public-apis/public-apis](https://github.com/public-apis/public-apis): Lo elegí porque contiene una recopilación de APIs.
+
+
+## Normas
+
+Todos los cambios llegan a `main` con un pull request.
