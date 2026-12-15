@@ -1,2 +1,11 @@
 # hello-world
-Tarea 3.4 de Entornos de Desarrollo
+
+Repositorio de la Tarea 3.4 de Entornos de Desarrollo (1º DAW).
+
+Hecho por leonel
+
+## Repositorios con estrella
+
+- [affaan-m/ECC](https://github.com/affaan-m/ECC): Lo elegi porque utiliza la inteligencia artificial para tareas de programación.
+- [microsoft/vscode](https://github.com/microsoft/vscode): Lo elegi porque Visual Studio Code es una herramienta muy útil que uso bastante en clase.
+- [public-apis/public-apis](https://github.com/public-apis/public-apis): Lo elegí porque contiene una recopilación de APIs.
