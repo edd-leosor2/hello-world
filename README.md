@@ -14,3 +14,11 @@ Hecho por leonel, en 1º DAW del IES La Asunción
 ## Normas
 
 Todos los cambios llegan a `main` con un pull request.
+
+## Entrega
+
+![Python application](https://github.com/edd-leosor2/hello-world/actions/workflows/python-app.yml/badge.svg)
+
+- Tablero: [Tarea 3.4](https://github.com/orgs/edd-leosor2/projects/1)
+- Evidencias: [carpeta evidencias](evidencias)
+- Paquete: [hello-world](https://github.com/edd-leosor2/hello-world/pkgs/container/hello-world)
